@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ana Cristina Jardim — Software Engineer</title>
+  <meta name="description" content="Software Engineer building developer tools for Solana. Creator of OPEN — Chrome DevTools for Solana." />
+
+  <meta property="og:title" content="Ana Cristina Jardim — Software Engineer" />
+  <meta property="og:description" content="Software Engineer building developer tools for Solana. Creator of OPEN." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%239945FF'/%3E%3Cstop offset='1' stop-color='%2314F195'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Ctext x='50' y='66' font-family='Inter,sans-serif' font-size='52' font-weight='700' text-anchor='middle' fill='%23000'%3EA%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <nav class="nav">
+    <a href="#" class="nav-logo">
+      <span class="logo-mark">AJ</span>
+      <span class="logo-text">Ana Jardim</span>
+    </a>
+    <div class="nav-links">
+      <a href="#project">OPEN</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          Available · São Paulo, Brasil
+        </div>
+        <h1 class="hero-title">
+          <span class="line">Ana Cristina</span>
+          <span class="line gradient-text">Jardim</span>
+        </h1>
+        <p class="hero-sub">
+          Software Engineer. I build backend systems for
+          <span class="accent">finance</span> — and developer tools for
+          <span class="accent">Solana</span>.
+        </p>
+        <div class="hero-meta">
+          <span>Software Engineer at <strong>Inteli Júnior</strong></span>
+          <span class="sep">·</span>
+          <span><strong>Inteli</strong> — Instituto de Tecnologia e Liderança</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#project" class="btn btn-primary">
+            See featured project
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/ana-cristina-jardim/" target="_blank" rel="noopener" class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured" id="project">
+      <div class="section-label">
+        <span class="label-dash"></span>
+        Featured project · The one I'm most proud of
+      </div>
+
+      <div class="project-card">
+        <div class="project-glow"></div>
+
+        <div class="project-header">
+          <div class="project-brand">
+            <div class="project-logo">
+              <svg viewBox="0 0 100 100" width="44" height="44">
+                <defs>
+                  <linearGradient id="opg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#9945FF"/>
+                    <stop offset="0.5" stop-color="#DC1FFF"/>
+                    <stop offset="1" stop-color="#14F195"/>
+                  </linearGradient>
+                </defs>
+                <rect width="100" height="100" rx="22" fill="url(#opg)"/>
+                <text x="50" y="66" font-family="Space Grotesk, sans-serif" font-size="44" font-weight="700" text-anchor="middle" fill="#0a0a0f">O</text>
+              </svg>
+            </div>
+            <div>
+              <h2 class="project-name">OPEN</h2>
+              <p class="project-tag">Chrome DevTools for Solana</p>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span class="chip">TypeScript</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">Solana RPC</span>
+            <span class="chip">Anchor IDL</span>
+            <span class="chip">CLI</span>
+          </div>
+        </div>
+
+        <p class="project-pitch">
+          <strong>One signature in. A complete picture out.</strong>
+          Replay any confirmed transaction, inspect every instruction, profile
+          compute units across the CPI tree, diff account state, and surface
+          optimization wins — rule-based by default, AI-augmented when you bring a key.
+        </p>
+
+        <div class="project-cta">
+          <a href="https://opendev-tx-solana.vercel.app" target="_blank" rel="noopener" class="btn btn-primary">
+            Try web app
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="https://open-dbe26606.mintlify.app" target="_blank" rel="noopener" class="btn btn-ghost">
+            Read docs
+          </a>
+          <a href="https://x.com/OpenDevT" target="_blank" rel="noopener" class="btn btn-ghost">
+            Follow on X
+          </a>
+        </div>
+
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <span class="terminal-title">~/solana — opendev</span>
+          </div>
+          <pre><code><span class="t-mut">$</span> <span class="t-c">npm</span> install -g opendevtool
+<span class="t-mut">$</span> <span class="t-c">opendev</span> tx <span class="t-str">&lt;SIGNATURE&gt;</span> --network mainnet
+
+<span class="t-ok">✓</span> Fetched transaction · 14 instructions
+<span class="t-ok">✓</span> Decoded with 3 Anchor IDLs
+<span class="t-ok">✓</span> Profiled compute · <span class="t-acc">187,432 CU</span> across CPI tree
+<span class="t-ok">✓</span> Insights ready · 2 optimizations found</code></pre>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">What you can do with it</h3>
+      <div class="grid grid-3">
+        <article class="feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <h4>Debug failures</h4>
+          <p>Replay a confirmed transaction and see exactly which CPI failed and why.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          </div>
+          <h4>Profile compute</h4>
+          <p>Per-instruction CU breakdown so you know which step is burning your budget.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h4>Pre-flight</h4>
+          <p>Simulate unsigned transactions from a base64 blob, <code>.ts</code>, <code>.rs</code>, or <code>.b64</code> file.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h4>Batch audit</h4>
+          <p>Run a list of signatures and export CSV/JSON for further analysis.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4>Catch anomalies</h4>
+          <p>Spam, MEV-like patterns, and nondeterministic failures flagged automatically.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2L12 16.8 5.7 21l2.3-7.2-6-4.6h7.6z"/></svg>
+          </div>
+          <h4>AI insights</h4>
+          <p>Plain-English optimization suggestions on top of deterministic rules.</p>
+        </article>
+      </div>
+
+      <h3 class="sub-heading">How it works</h3>
+      <div class="grid grid-4">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h4>Fetch</h4>
+          <p>Pull the confirmed transaction and account states from any Solana RPC.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h4>Decode</h4>
+          <p>Anchor IDLs and native decoders resolve every instruction to typed arguments.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h4>Profile</h4>
+          <p>Compute units, CPI tree, log slices, and account diffs per instruction.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <h4>Insight</h4>
+          <p>Rule-based checks run locally; with a key, an LLM adds suggestions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-label">
+        <span class="label-dash"></span>
+        Projects · Real partners, real shipping
+      </div>
+      <p class="projects-intro">
+        End-to-end projects built at <strong>Inteli</strong> in semester-long partnerships with companies —
+        scoped, designed, shipped, and presented to the client.
+      </p>
+
+      <div class="projects-grid">
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-partner">Equiem</span>
+            <span class="proj-date">Feb — Apr 2026</span>
+          </div>
+          <h3>Distributed onboarding platform</h3>
+          <p>Full-stack SaaS onboarding automation. Three-tier architecture, real-time validation, AWS integration. Reduced operational friction across the entire client integration cycle — built entirely in English with an international team.</p>
+          <div class="proj-chips">
+            <span class="chip">Angular</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Python</span>
+            <span class="chip">AWS S3</span>
+            <span class="chip">AWS SQS</span>
+            <span class="chip">Docker</span>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-partner">Comgás</span>
+            <span class="proj-date">Oct — Dec 2025</span>
+          </div>
+          <h3>IoT monitoring for gas boilers</h3>
+          <p>Real-time monitoring solution integrating flow and temperature sensors with an ESP32 microcontroller. Estimates thermal energy (kWh) and gas consumption. Dashboard with role-based access, alerts, historical view, CSV export, and a cost module.</p>
+          <div class="proj-chips">
+            <span class="chip">ESP32</span>
+            <span class="chip">IoT</span>
+            <span class="chip">Hardware/Software</span>
+            <span class="chip">Dashboard</span>
+          </div>
+          <a href="https://github.com/InteliProjects/2025-2B-T16-IN04-G05" target="_blank" rel="noopener" class="proj-link">
+            View on GitHub
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-partner">Fadel</span>
+            <span class="proj-date">Aug — Oct 2025</span>
+          </div>
+          <h3>Predictive maintenance for fleet logistics</h3>
+          <p>Predictive platform that estimates the cost of a truck's next maintenance. Cleaned and modeled real fleet data, trained a Random Forest regression model, and shipped an intuitive interface. Hit <strong>R² 0.87</strong> and <strong>MAE 227.16</strong>. Conducted in English.</p>
+          <div class="proj-chips">
+            <span class="chip">Python</span>
+            <span class="chip">Random Forest</span>
+            <span class="chip">Data Modeling</span>
+            <span class="chip">Regression</span>
+          </div>
+          <a href="https://github.com/InteliProjects/2025-2A-T16-IN03-G02" target="_blank" rel="noopener" class="proj-link">
+            View on GitHub
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-partner">IPT</span>
+            <span class="proj-date">Apr — Jun 2025</span>
+          </div>
+          <h3>Inspecionando — building inspection web app</h3>
+          <p>10-week build with IPT (Instituto de Pesquisas Tecnológicas) to digitalize building inspection workflows. MVC, relational DB, auth, and role-based access for 3 profiles. Mobile version for field capture with photos; desktop for admin and reporting.</p>
+          <div class="proj-chips">
+            <span class="chip">JavaScript</span>
+            <span class="chip">EJS</span>
+            <span class="chip">MVC</span>
+            <span class="chip">Auth</span>
+            <span class="chip">Responsive</span>
+          </div>
+          <a href="https://github.com/InteliProjects/2025-1B-T16-IN02-G03" target="_blank" rel="noopener" class="proj-link">
+            View on GitHub
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <span class="proj-partner">BTG Pactual</span>
+            <span class="proj-date">Feb — Apr 2025</span>
+          </div>
+          <h3>Gamified onboarding for new analysts</h3>
+          <p>Interactive game to make BTG Pactual's new-analyst onboarding more dynamic. Map of mini-games and intro content — gamified learning to help new hires adapt to the bank's culture and workflows.</p>
+          <div class="proj-chips">
+            <span class="chip">Game Design</span>
+            <span class="chip">Figma</span>
+            <span class="chip">Unity</span>
+          </div>
+          <a href="https://github.com/InteliProjects/2025-1A-T16-IN01-G05" target="_blank" rel="noopener" class="proj-link">
+            View on GitHub
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-label">
+        <span class="label-dash"></span>
+        About
+      </div>
+      <div class="about-grid">
+        <div>
+          <h2 class="about-title">
+            Backend for finance.
+            <span class="gradient-text">Developer tools</span>
+            for Solana.
+          </h2>
+        </div>
+        <div class="about-body">
+          <p>
+            I'm a <strong>Software Engineering student at Inteli</strong> in São Paulo with
+            backend experience in financial technology — most recently at <strong>BTG Pactual</strong>,
+            building data pipelines and contributing to an offshore fund booking system in C# and .NET.
+          </p>
+          <p>
+            I also build games at <strong>Inteli Game Lab</strong> and Web3 developer tools like
+            <a href="#project">OPEN</a>. My interests live at the intersection of financial
+            markets, quantitative analysis, and technology applied to business.
+          </p>
+          <ul class="bullets">
+            <li>Backend &amp; data processing for financial systems</li>
+            <li>Messaging and integration pipelines at scale</li>
+            <li>Developer experience on Solana — CLI, decoders, profiling</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="section-label">
+        <span class="label-dash"></span>
+        Experience
+      </div>
+      <div class="timeline">
+
+        <article class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-badge exp-current">Now</span>
+            <span class="exp-date">Feb 2026 — Present</span>
+            <span class="exp-loc">São Paulo, BR · 4 mo</span>
+          </div>
+          <div class="exp-body">
+            <h4 class="exp-role">Developer</h4>
+            <span class="exp-company">Inteli Júnior</span>
+            <p class="exp-desc">Member of the project team. Deliver tech solutions to real clients, applying engineering coursework to high-impact work.</p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-badge exp-current">Now</span>
+            <span class="exp-date">Feb 2026 — Present</span>
+            <span class="exp-loc">São Paulo, BR · 4 mo</span>
+          </div>
+          <div class="exp-body">
+            <h4 class="exp-role">Chief Financial Officer</h4>
+            <span class="exp-company">Inteli Game Lab</span>
+            <p class="exp-desc">Structure the club's budget and manage cash flow strategically — every expense and revenue tracked to keep projects viable.</p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-date">Jan 2026</span>
+            <span class="exp-loc">São Paulo, BR · 1 mo</span>
+          </div>
+          <div class="exp-body">
+            <h4 class="exp-role">Summer Intern · IT NAV Offshore</h4>
+            <span class="exp-company">BTG Pactual</span>
+            <p class="exp-desc">Back-end work in C# / .NET on a critical offshore-funds booking system. Updated a queue-redirect service integrating <strong>RabbitMQ</strong> and <strong>IBM MQ</strong>, with messaging logic to keep the pipeline stable and reliable.</p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-date">Mar — Dec 2025</span>
+            <span class="exp-loc">São Paulo, BR · 10 mo</span>
+          </div>
+          <div class="exp-body">
+            <h4 class="exp-role">Game Developer</h4>
+            <span class="exp-company">Inteli Game Lab</span>
+            <p class="exp-desc">Programmed game mechanics and helped run the full development cycle, turning ideas into playable projects with a multi-disciplinary team.</p>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-meta">
+            <span class="exp-date">Jul 2025</span>
+            <span class="exp-loc">São Paulo, BR · 1 mo</span>
+          </div>
+          <div class="exp-body">
+            <h4 class="exp-role">Summer Intern · IT Funds</h4>
+            <span class="exp-company">BTG Pactual</span>
+            <p class="exp-desc">Shipped a C# / .NET pipeline that pulls open data from CVM daily and stores it in <strong>AWS S3</strong> and an internal <strong>SQL Server</strong>. First taste of production engineering at Latin America's largest investment bank.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="background">
+      <div class="section-label">
+        <span class="label-dash"></span>
+        Education · Skills · Languages
+      </div>
+      <div class="bg-grid">
+        <div class="edu-card">
+          <span class="edu-period">Feb 2025 — Dec 2028</span>
+          <h3>Bachelor’s Degree in Software Engineering</h3>
+          <p>Inteli — Instituto de Tecnologia e Liderança</p>
+        </div>
+        <div class="skills-card">
+          <span class="card-label">Web3 & Solana</span>
+          <div class="chips chips-lg" style="margin-bottom: 24px;">
+            <span class="chip">Solana</span>
+            <span class="chip">Web3.js</span>
+            <span class="chip">Anchor</span>
+            <span class="chip">Rust</span>
+          </div>
+          <span class="card-label">Web & Backend</span>
+          <div class="chips chips-lg">
+            <span class="chip">TypeScript</span>
+            <span class="chip">React.js</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Python</span>
+            <span class="chip">C#</span>
+            <span class="chip">.NET</span>
+            <span class="chip">AWS</span>
+            <span class="chip">SQL Server</span>
+            <span class="chip">RabbitMQ</span>
+          </div>
+        </div>
+        <div class="lang-card">
+          <span class="card-label">Languages</span>
+          <ul class="lang-list">
+            <li><span>Português</span><em>Native</em></li>
+            <li><span>English</span><em>Full Professional</em></li>
+            <li><span>Español</span><em>Professional</em></li>
+            <li><span>Français</span><em>Elementary</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="certs">
+      <div class="section-label">
+        <span class="label-dash"></span>
+        Certifications
+      </div>
+      <div class="cert-grid">
+        <div class="cert">AWS Cloud Practitioner Essentials</div>
+        <div class="cert">AWS Academy Graduate - Generative AI Foundations</div>
+        <div class="cert">Data Analysis with Python</div>
+        <div class="cert">Peer Mediation Program</div>
+        <div class="cert">DELE Spanish Certification</div>
+        <div class="cert">Python 3</div>
+        <div class="cert">Cloud DevOps Immersion</div>
+        <div class="cert">Front-End Immersion</div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-card">
+        <h2>Let's build something.</h2>
+        <p>Open to collaborations, interesting problems, and good conversations — in fintech, Web3, or anything in between.</p>
+        <div class="contact-actions">
+          <a href="mailto:anacristinaalvesjardim@gmail.com" class="btn btn-primary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email
+          </a>
+          <a href="https://www.linkedin.com/in/ana-cristina-jardim/" target="_blank" rel="noopener" class="btn btn-ghost">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://github.com/AnaCris007" target="_blank" rel="noopener" class="btn btn-ghost">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.6-4-1.6-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.7-5.5 6 .5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3"/></svg>
+            GitHub
+          </a>
+          <a href="https://x.com/AnaGarden007" target="_blank" rel="noopener" class="btn btn-ghost">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            @AnaGarden007
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year"></span> Ana Cristina Jardim</span>
+    <span class="foot-sep">·</span>
+    <span>Built with care · Powered by Solana energy</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
